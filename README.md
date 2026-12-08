@@ -1,5 +1,12 @@
 # pyMOE
+[![Bracara Photonics](https://img.shields.io/badge/Spin--Out-Bracara%20Photonics-0F1E36?style=flat-square)](https://bracara-photonics.com)
+[![Bracara Studio](https://img.shields.io/badge/Platform-Bracara%20Studio-00A8B5?style=flat-square)](https://studio.bracara-photonics.com)
+
+*`pyMOE` is being integrated into **[Bracara Photonics](https://bracara-photonics.com)** for end-to-end flat optics design, inverse optimization, and wafer-scale fabrication—try the platform in **[Bracara Studio](https://studio.bracara-photonics.com)**.*
+
 Python library for designing and producing masks for Micro Optical Elements. 
+
+
 
 
 # Features
@@ -86,3 +93,10 @@ From root folder run
 ```
 pytest
 ```    
+
+
+## What's New: Bracara Photonics & Bracara Studio Integration
+
+`pyMOE` is now being integrated into **[Bracara Photonics](https://bracara-photonics.com)**, our spin-out focused on taking flat optics from concept to production—covering end-to-end optical design, inverse optimization, and micro/nanofabrication.
+
+While `pyMOE` remains available here, we are building a unified, fabrication-aware design environment in **[Bracara Studio](https://studio.bracara-photonics.com)**. Check it out if you are looking to take diffractive and meta-optical designs directly into prototyping and wafer-scale manufacturing.
